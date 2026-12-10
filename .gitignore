@@ -2,5 +2,9 @@ db.sqlite3
 django_tutorial/__pycache__/
 polls/__pycache__/
 polls/migrations/__pycache__/
-
+staticfiles/
+venv/
+db.json
+uwsgi.ini
+django_tutorial/local_settings.py
 
